@@ -1,5 +1,6 @@
 ### Map Sleep
-There's normally a 10 millisecond sleep in the map render code, which makes it very laggy. This setting lets you change or remove that.
+There's normally a 10 millisecond sleep in the map render code, which makes it very laggy.<br/>
+This setting lets you change or remove that.
 
 ### Editor Camera
 Settings to adjust the speed of the editor free camera. Separate settings for base speed, shift speed, and control speed.
